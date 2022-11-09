@@ -1,0 +1,1 @@
+* Should the user be able to answer the quiz partially, or should validation enforce that they answer all questions?
