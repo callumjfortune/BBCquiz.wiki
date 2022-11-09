@@ -13,6 +13,6 @@
 * Videos of 1 min are too long, but it depends on difficulty
 * Maximum 3-5 questions for topic
 * No nickname authentication needed
-* Make it as possible to use but still possibly use GDPR popup for legal reasons
+* Make it as possible to use but still possibly use GDPR footer (not popup) for legal reasons
 * Don't display metrics publicly
 * Other formats could be drag and drop questions and voice recognition
