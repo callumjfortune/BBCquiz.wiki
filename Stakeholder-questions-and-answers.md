@@ -1,1 +1,6 @@
 * Should the user be able to answer the quiz partially, or should validation enforce that they answer all questions?
+* Where are the videos going to be sourced?
+* How long roughly are the videos going to be?
+* Are nicknames going to be protected by authentication, or will they be bound to the device?
+* Should we ask for consent from the user before storing metrics on them?
+* Should we display details on the metrics (like how many times quiz topics have been visited) on the front page?
