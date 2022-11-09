@@ -3,7 +3,7 @@
 * Where are the videos going to be sourced?
 * How long roughly are the videos going to be?
 * How many videos do we need and to what extent?
-
 * Are nicknames going to be protected by authentication, or will they be bound to the device?
 * Should we ask for consent from the user before storing metrics on them?
 * Should we display details on the metrics (like how many times quiz topics have been visited) on the front page?
+* Are there any other format types we need to implement besides multiple-choice, video and true-or-false question formats?
